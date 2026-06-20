@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    bill amount:<input type="number" id="a" placeholder="shinchan">
+    <button onclick="manish()">run</button>
+    <h1 id="offer"></h1>
+    <script>
+        function manish(){
+            let purch=Number(document.getElementById("a").value);
+            if(purch>=2000){
+                document.getElementById("offer").innerHTML=purch-20;
+                
+            }
+            else if(purch>1000){
+                document.getElementById("offer").innerHTML=purch-10;
+                
+            }
+            else{
+               document.getElementById("offer").innerHTML=purch-5;
+            }
+
+            
+
+        }
+    </script>
+    
+</body>
+</html>
